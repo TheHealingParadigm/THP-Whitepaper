@@ -1,2 +1,2 @@
 # THP-Whitepaper
-The Healing 
+The Healing Paradim's DAO Whitepaper
